@@ -1,0 +1,9 @@
+[package]
+name = "abidec-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["Hannah Parker"]
+description = "Static ABI return-data decoder for fixed-width words"
+license = "MIT"
+
+[dependencies]
